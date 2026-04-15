@@ -1,0 +1,4 @@
+Session08-Bt02-Phần1
+- Code đã có kiểm tra bindingResult.hasErrors() và return "employee-form" nhưng hệ thống vẫn quăng lỗi 400 Bad Request và hiển thị trang trắng tại vì:
+	+ Code hiện tại bị sai thứ tự: BindingResult không đứng ngay sau employee cho nên Spring không “gắn” lỗi validation vào bindingResult nên
+	Kết quả: Spring ném luôn exception trả về lỗi 400
